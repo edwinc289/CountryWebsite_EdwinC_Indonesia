@@ -1,5 +1,3 @@
-
-
 <!DOCTYPE html>
 <!-- WD Lesson 2.6: 
      How can we create a website?
@@ -17,9 +15,15 @@
     <link href="style.css" rel="stylesheet" type="text/css" />
     <script src="script.js"></script>
     <style>
+      body{
+        background-color: bisque;
+      }
       /* Challenge 6: Using internal styling,  change the color of the web page.
 
+      
+
       /* Further challenges are located in style.css  */
+      
 
       /* Challenge 12: Create the other pages in the sitemap using index.html as the template. 
                        Modify the heading in the banner container appropriately to match the topic of the web page.
@@ -28,17 +32,34 @@
 
       */
       
+      
+      
+      
     </style>
   </head>
   <body>
     <!-- Challenge 1: Create the navigation bar in support of the sitemap associated with the website. -->
+      <nav> 
+        <a href="index.html"> Home </a>  
+        <a href="page1.html"> Home </a>  
+        <a href="page2.html"> Home </a>  
+        <a href="page3.html"> Home </a>  
+
+      </nav>
 
     <!-- Challenge 2: Create a banner container with heading of "Web Development".  Give it a class of "banner".-->
+      <div class="banner">
+         <h1> Web Development </h1>
+      </div>
 
     <div class="main">
       <!-- Challenge 3: Add the image of webicons.png-->
+        <img src="webicons.png" style="height:300px;">
       <!-- Challenge 4: Using inline styling, resize the above image appropriately -->
+       
       <!-- Challenge 5: Write a paragraph describing web development.  Discuss the purpose of HTML, CSS and JavaScript -->
+       <p> The purpose of HTML is to display code, and CSS is to style code. </p>
+
 
     </div>
 
