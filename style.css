@@ -2,10 +2,10 @@ nav{
   padding:5px
 }
 nav a{
-  color:black;
+  color: yellow;
   margin:0 10px 0 10px;
   display:inline-block;
-  width:20%;
+  width:40%;
   text-align:center;
 }
 
@@ -22,13 +22,14 @@ a{
 
 /* Challenge 9: Change the bottom border of the hyperlinks in the <nav> element to 2px solid black when the visitor hovers over it */
 nav a:hover{
-  border-bottom: 2px solid black;
+  border-bottom: 3px solid black;
 }
 
 /* Challenge 10: Change the background color to blue and the text to white for elements with an class of "banner" */
 .banner{
-  background-color: blue;
-  color:white;
+  background-color: White;
+  color:black;
+  ;
 }
 
 /* Challenge 11: Make the font size bigger and the color of the text to blue for elements with a class of "main" */
@@ -36,5 +37,11 @@ nav a:hover{
   font-size: 20pt;
   color:blue;
 }
+
+p{
+  font-size: 15pt;
+}
+
+
 
 
