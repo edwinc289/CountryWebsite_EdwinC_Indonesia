@@ -7,6 +7,7 @@ nav a{
   display:inline-block;
   width:40%;
   text-align:center;
+  flex: 1;
 }
 
 /* Challenge 7: Make the font for all elements Arial */
@@ -16,11 +17,20 @@ body{
 
 .container{
   display: flex;
+  background-color: red;
+  outline: 1px solid black;
+
 }
 
-.container a{
-  flex: 1;
+.container p{
+  color: white;
+  text-align: center;
+  background-color: red;
+  
+  
 }
+
+
 
 /* Challenge 8: Remove the underline for all hyperlinks */
 a{
@@ -35,19 +45,7 @@ nav a:hover{
 
 /* Challenge 10: Change the background color to blue and the text to white for elements with an class of "banner" */
 .banner{
-  background-color: White;
-  color:black;
-  ;
-}
-
-/* Challenge 11: Make the font size bigger and the color of the text to blue for elements with a class of "main" */
-.main{
-  font-size: 20pt;
-  color:white;
-}
-
-p{
-  font-size: 15pt;
+  color:black; 
 }
 
 h1 {
@@ -56,6 +54,18 @@ h1 {
   padding-bottom: 20px;
   text-align: center;
 }
+
+p{
+  font-size: 15pt;
+}
+
+div{
+  outline: 1px solid black;
+}
+
+
+
+
 
 
 
